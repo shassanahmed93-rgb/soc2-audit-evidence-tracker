@@ -1,0 +1,41 @@
+Request ID,Auditor Request,SOC 2 Criteria Mapping,Evidence Owner,Evidence Type,Due Date,Status
+AR-001,Provide the current information security policy and approval record.,CC1.1; CC5.2,Security Lead,Approved policy + approval minutes,2026-11-30,Ready
+AR-002,Provide the current organizational chart and security reporting lines.,CC1.2,People Operations,Organization chart,2026-12-08,In Progress
+AR-003,Provide the current system description and service commitments.,CC2.3; CC3.2,GRC Analyst,System description,2026-12-09,Not Started
+AR-004,Provide the risk assessment methodology and latest completed assessment.,CC3.1; CC3.2,GRC Analyst,Methodology + risk register,2026-11-28,Ready
+AR-005,Provide evidence that identified risks have assigned owners and treatment plans.,CC3.2; CC3.4,Risk Owners,Risk register + treatment plans,2026-12-06,In Progress
+AR-006,Provide the current asset inventory for in-scope systems.,CC6.1; CC3.2,IT Operations,Asset inventory export,2026-12-07,Not Started
+AR-007,Provide the user access listing for production systems at period end.,CC6.1,IT Operations,IAM export,2026-11-29,Ready
+AR-008,Provide evidence of management approval for new user access requests.,CC6.2,People Operations,Access tickets,2026-12-02,Rejected
+AR-009,Provide the most recent quarterly user access review and sign-off.,CC6.1; CC6.2,System Owners,Access review workbook,2026-11-27,Late
+AR-010,Provide the terminated-user listing and evidence of timely access removal.,CC6.2,People Operations,Termination tickets + IAM logs,2026-12-05,In Progress
+AR-011,Provide the MFA configuration for privileged and remote access.,CC6.1,IT Operations,Identity provider configuration export,2026-12-04,Ready
+AR-012,Provide the privileged account inventory and periodic review evidence.,CC6.1; CC6.3,Security Lead,Privileged account register,2026-12-10,Not Started
+AR-013,Provide the password and authentication configuration standards.,CC6.1,IT Operations,Configuration export + standard,2026-12-11,In Progress
+AR-014,Provide the change management policy and documented approval workflow.,CC8.1,Engineering Lead,Policy + workflow,2026-11-30,Ready
+AR-015,Provide a sample of production changes with testing and approval evidence.,CC8.1,Engineering Lead,Change tickets + deployment records,2026-12-03,Rejected
+AR-016,Provide the production deployment log for the audit period.,CC8.1,DevOps Lead,CI/CD deployment log,2026-12-08,In Progress
+AR-017,Provide evidence that emergency changes receive retrospective review.,CC8.1,Engineering Lead,Emergency change tickets,2026-12-12,Not Started
+AR-018,Provide the secure development lifecycle standard and code review requirements.,CC8.1; CC7.1,Engineering Lead,SDLC standard,2026-12-13,Not Started
+AR-019,Provide the vulnerability management policy and remediation SLAs.,CC7.1; CC7.2,Security Lead,Policy + remediation standard,2026-12-01,Ready
+AR-020,Provide the latest vulnerability scan summary for in-scope production assets.,CC7.1; CC7.2,Security Lead,Scanner report,2026-12-06,In Progress
+AR-021,Provide evidence of remediation or risk acceptance for critical findings.,CC7.2; CC3.4,Engineering Lead,Tickets + risk acceptances,2026-12-14,Not Started
+AR-022,Provide security event logging configuration and retention settings.,CC7.2; CC7.3,DevOps Lead,Logging configuration export,2026-12-07,In Progress
+AR-023,Provide a sample of security alerts and investigation records.,CC7.2; CC7.3,Security Lead,Alert records + case notes,2026-12-15,Not Started
+AR-024,Provide the incident response plan and current contact/escalation list.,CC7.4,Security Lead,Incident response plan,2026-11-29,Ready
+AR-025,"Provide incident register and evidence of post-incident reviews, if applicable.",CC7.4; CC7.5,Security Lead,Incident register + PIRs,2026-12-16,Not Started
+AR-026,Provide the latest backup job success/failure report.,A1.2,DevOps Lead,Backup monitoring report,2026-12-05,Late
+AR-027,Provide evidence of a completed restore test and documented outcome.,A1.3,DevOps Lead,Restore test record,2026-12-17,Not Started
+AR-028,Provide the business continuity and disaster recovery plans.,A1.2; A1.3,Operations Lead,BCP/DR plans,2026-12-02,Ready
+AR-029,Provide the latest vendor inventory with criticality and service owner.,CC9.2,Procurement Lead,Vendor register,2026-12-06,In Progress
+AR-030,Provide due diligence and security review evidence for critical vendors.,CC9.2,GRC Analyst,Vendor assessment records,2026-12-18,Not Started
+AR-031,Provide current SOC reports or equivalent assurance for critical cloud providers.,CC9.2,Procurement Lead,Provider assurance reports,2026-12-19,Not Started
+AR-032,Provide the security awareness training plan and completion report.,CC1.4,People Operations,LMS completion export,2026-11-30,Ready
+AR-033,"Provide evidence of background screening for in-scope personnel, where applicable.",CC1.4,People Operations,Screening completion log,2026-12-20,Not Started
+AR-034,Provide the data classification standard and handling requirements.,CC6.1; C1.1,GRC Analyst,Data classification policy,2026-12-04,In Progress
+AR-035,Provide encryption standards and evidence of encryption for data at rest and in transit.,CC6.7; C1.1,DevOps Lead,Configuration exports + standards,2026-12-21,Not Started
+AR-036,Provide the data retention and secure disposal standard.,C1.1; C1.2,GRC Analyst,Retention schedule + policy,2026-12-22,Not Started
+AR-037,Provide customer security commitments and the process for communicating changes.,CC2.3; CC2.4,Customer Success Lead,Contract template + notices,2026-12-23,Not Started
+AR-038,Provide the list of subservice organizations and treatment approach.,CC9.2,GRC Analyst,Subservice organization register,2026-12-24,Not Started
+AR-039,Provide evidence of monitoring control performance and escalation of exceptions.,CC4.1; CC4.2,GRC Analyst,Control monitoring report,2026-12-25,Not Started
+AR-040,Provide management's approval of the latest security risk and control review.,CC1.2; CC4.2,Executive Sponsor,Management review minutes,2026-12-26,Not Started
