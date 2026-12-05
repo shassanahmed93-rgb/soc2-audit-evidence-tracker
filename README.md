@@ -59,5 +59,5 @@ soc2-audit-evidence-tracker/
 ├── dashboard/
 │   └── dashboard_preview.png
 └── screenshots/
-    └── audit_snapshot.png
+    └── audit_snapshot.svg
 ```
