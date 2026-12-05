@@ -1,0 +1,44 @@
+# Auditor Request List (40 fictional requests)
+
+See the `Audit Tracker` tab in the workbook for owner, due date, status, evidence type and notes. The 40 requests cover governance, risk, access, change management, vulnerability management, logging, incident response, availability, vendor management, people controls and confidentiality/privacy-related criteria.
+
+- **AR-001** Provide the current information security policy and approval record. (mapping: `CC1.1; CC5.2`; owner: Security Lead; evidence: Approved policy + approval minutes; due: 2026-11-30; sample status: Ready).
+- **AR-002** Provide the current organizational chart and security reporting lines. (mapping: `CC1.2`; owner: People Operations; evidence: Organization chart; due: 2026-12-08; sample status: In Progress).
+- **AR-003** Provide the current system description and service commitments. (mapping: `CC2.3; CC3.2`; owner: GRC Analyst; evidence: System description; due: 2026-12-09; sample status: Not Started).
+- **AR-004** Provide the risk assessment methodology and latest completed assessment. (mapping: `CC3.1; CC3.2`; owner: GRC Analyst; evidence: Methodology + risk register; due: 2026-11-28; sample status: Ready).
+- **AR-005** Provide evidence that identified risks have assigned owners and treatment plans. (mapping: `CC3.2; CC3.4`; owner: Risk Owners; evidence: Risk register + treatment plans; due: 2026-12-06; sample status: In Progress).
+- **AR-006** Provide the current asset inventory for in-scope systems. (mapping: `CC6.1; CC3.2`; owner: IT Operations; evidence: Asset inventory export; due: 2026-12-07; sample status: Not Started).
+- **AR-007** Provide the user access listing for production systems at period end. (mapping: `CC6.1`; owner: IT Operations; evidence: IAM export; due: 2026-11-29; sample status: Ready).
+- **AR-008** Provide evidence of management approval for new user access requests. (mapping: `CC6.2`; owner: People Operations; evidence: Access tickets; due: 2026-12-02; sample status: Rejected).
+- **AR-009** Provide the most recent quarterly user access review and sign-off. (mapping: `CC6.1; CC6.2`; owner: System Owners; evidence: Access review workbook; due: 2026-11-27; sample status: Late).
+- **AR-010** Provide the terminated-user listing and evidence of timely access removal. (mapping: `CC6.2`; owner: People Operations; evidence: Termination tickets + IAM logs; due: 2026-12-05; sample status: In Progress).
+- **AR-011** Provide the MFA configuration for privileged and remote access. (mapping: `CC6.1`; owner: IT Operations; evidence: Identity provider configuration export; due: 2026-12-04; sample status: Ready).
+- **AR-012** Provide the privileged account inventory and periodic review evidence. (mapping: `CC6.1; CC6.3`; owner: Security Lead; evidence: Privileged account register; due: 2026-12-10; sample status: Not Started).
+- **AR-013** Provide the password and authentication configuration standards. (mapping: `CC6.1`; owner: IT Operations; evidence: Configuration export + standard; due: 2026-12-11; sample status: In Progress).
+- **AR-014** Provide the change management policy and documented approval workflow. (mapping: `CC8.1`; owner: Engineering Lead; evidence: Policy + workflow; due: 2026-11-30; sample status: Ready).
+- **AR-015** Provide a sample of production changes with testing and approval evidence. (mapping: `CC8.1`; owner: Engineering Lead; evidence: Change tickets + deployment records; due: 2026-12-03; sample status: Rejected).
+- **AR-016** Provide the production deployment log for the audit period. (mapping: `CC8.1`; owner: DevOps Lead; evidence: CI/CD deployment log; due: 2026-12-08; sample status: In Progress).
+- **AR-017** Provide evidence that emergency changes receive retrospective review. (mapping: `CC8.1`; owner: Engineering Lead; evidence: Emergency change tickets; due: 2026-12-12; sample status: Not Started).
+- **AR-018** Provide the secure development lifecycle standard and code review requirements. (mapping: `CC8.1; CC7.1`; owner: Engineering Lead; evidence: SDLC standard; due: 2026-12-13; sample status: Not Started).
+- **AR-019** Provide the vulnerability management policy and remediation SLAs. (mapping: `CC7.1; CC7.2`; owner: Security Lead; evidence: Policy + remediation standard; due: 2026-12-01; sample status: Ready).
+- **AR-020** Provide the latest vulnerability scan summary for in-scope production assets. (mapping: `CC7.1; CC7.2`; owner: Security Lead; evidence: Scanner report; due: 2026-12-06; sample status: In Progress).
+- **AR-021** Provide evidence of remediation or risk acceptance for critical findings. (mapping: `CC7.2; CC3.4`; owner: Engineering Lead; evidence: Tickets + risk acceptances; due: 2026-12-14; sample status: Not Started).
+- **AR-022** Provide security event logging configuration and retention settings. (mapping: `CC7.2; CC7.3`; owner: DevOps Lead; evidence: Logging configuration export; due: 2026-12-07; sample status: In Progress).
+- **AR-023** Provide a sample of security alerts and investigation records. (mapping: `CC7.2; CC7.3`; owner: Security Lead; evidence: Alert records + case notes; due: 2026-12-15; sample status: Not Started).
+- **AR-024** Provide the incident response plan and current contact/escalation list. (mapping: `CC7.4`; owner: Security Lead; evidence: Incident response plan; due: 2026-11-29; sample status: Ready).
+- **AR-025** Provide incident register and evidence of post-incident reviews, if applicable. (mapping: `CC7.4; CC7.5`; owner: Security Lead; evidence: Incident register + PIRs; due: 2026-12-16; sample status: Not Started).
+- **AR-026** Provide the latest backup job success/failure report. (mapping: `A1.2`; owner: DevOps Lead; evidence: Backup monitoring report; due: 2026-12-05; sample status: Late).
+- **AR-027** Provide evidence of a completed restore test and documented outcome. (mapping: `A1.3`; owner: DevOps Lead; evidence: Restore test record; due: 2026-12-17; sample status: Not Started).
+- **AR-028** Provide the business continuity and disaster recovery plans. (mapping: `A1.2; A1.3`; owner: Operations Lead; evidence: BCP/DR plans; due: 2026-12-02; sample status: Ready).
+- **AR-029** Provide the latest vendor inventory with criticality and service owner. (mapping: `CC9.2`; owner: Procurement Lead; evidence: Vendor register; due: 2026-12-06; sample status: In Progress).
+- **AR-030** Provide due diligence and security review evidence for critical vendors. (mapping: `CC9.2`; owner: GRC Analyst; evidence: Vendor assessment records; due: 2026-12-18; sample status: Not Started).
+- **AR-031** Provide current SOC reports or equivalent assurance for critical cloud providers. (mapping: `CC9.2`; owner: Procurement Lead; evidence: Provider assurance reports; due: 2026-12-19; sample status: Not Started).
+- **AR-032** Provide the security awareness training plan and completion report. (mapping: `CC1.4`; owner: People Operations; evidence: LMS completion export; due: 2026-11-30; sample status: Ready).
+- **AR-033** Provide evidence of background screening for in-scope personnel, where applicable. (mapping: `CC1.4`; owner: People Operations; evidence: Screening completion log; due: 2026-12-20; sample status: Not Started).
+- **AR-034** Provide the data classification standard and handling requirements. (mapping: `CC6.1; C1.1`; owner: GRC Analyst; evidence: Data classification policy; due: 2026-12-04; sample status: In Progress).
+- **AR-035** Provide encryption standards and evidence of encryption for data at rest and in transit. (mapping: `CC6.7; C1.1`; owner: DevOps Lead; evidence: Configuration exports + standards; due: 2026-12-21; sample status: Not Started).
+- **AR-036** Provide the data retention and secure disposal standard. (mapping: `C1.1; C1.2`; owner: GRC Analyst; evidence: Retention schedule + policy; due: 2026-12-22; sample status: Not Started).
+- **AR-037** Provide customer security commitments and the process for communicating changes. (mapping: `CC2.3; CC2.4`; owner: Customer Success Lead; evidence: Contract template + notices; due: 2026-12-23; sample status: Not Started).
+- **AR-038** Provide the list of subservice organizations and treatment approach. (mapping: `CC9.2`; owner: GRC Analyst; evidence: Subservice organization register; due: 2026-12-24; sample status: Not Started).
+- **AR-039** Provide evidence of monitoring control performance and escalation of exceptions. (mapping: `CC4.1; CC4.2`; owner: GRC Analyst; evidence: Control monitoring report; due: 2026-12-25; sample status: Not Started).
+- **AR-040** Provide management's approval of the latest security risk and control review. (mapping: `CC1.2; CC4.2`; owner: Executive Sponsor; evidence: Management review minutes; due: 2026-12-26; sample status: Not Started).
